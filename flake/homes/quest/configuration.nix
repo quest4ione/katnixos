@@ -20,9 +20,9 @@
       self.homeModules.anki
 
       # games
-      self.homeModules.discord
+      # self.homeModules.discord
       self.homeModules.prism-launcher
-      self.homeModules.osu-lazer
+      # self.homeModules.osu-lazer
       self.homeModules.itch
     ];
   };
