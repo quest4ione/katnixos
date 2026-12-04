@@ -11,6 +11,11 @@
             (lib.getExe pkgs.noctalia)
           ];
 
+          cursor = {
+            xcursor-theme = "SaturdayCursor";
+            xcursor-size = 64;
+          };
+
           input = {
             keyboard = {
               xkb = {
